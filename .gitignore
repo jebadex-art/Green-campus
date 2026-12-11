@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.env*.local
+
+# Generated locally on first launch by ensure_initialized()
+database/
+data/
+models/
